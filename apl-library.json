@@ -1,20 +1,20 @@
 {
-  "name": "multi_model_server",
-  "package": "multi-model-server",
-  "version": "1.0.0",
-  "title": "مكتبة multi_model_server — مكتبة mms للغة APL للغة APL",
-  "description": "مكتبة mms للغة APL. كلمات عربية للغة APL تلف حزمة mms.",
-  "entry": "multi_model_server_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "multi-model-server"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "multi_model_server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-multi_model_server"
+ "name": "multi_model_server",
+ "package": "multi-model-server",
+ "version": "1.0.0",
+ "title": "مكتبة multi_model_server للغة APL",
+ "description": "مكتبة mms للغة APL. كلمات عربية للغة APL تلف حزمة mms.",
+ "entry": "multi_model_server_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "multi-model-server"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "multi_model_server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-multi_model_server"
 }
